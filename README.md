@@ -39,9 +39,14 @@ Acredito que a melhor maneira de aprender é colocando a mão na massa, desenvol
 - Desenvolvimento de projetos práticos
 - Linux e administração de sistemas
 
-## 📊 Estatísticas do GitHub
+## 
+<h2 align="center">📊 Estatísticas do GitHub</h2>
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Memphis-try&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Memphis-try\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Memphis-try&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Memphis-try\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" /> \</p>
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Memphis-try&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Memphis-try&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+</div>
 
 ## 🎯 Objetivos
 
